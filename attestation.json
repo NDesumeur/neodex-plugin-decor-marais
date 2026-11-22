@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.decormarais",
+  "repo": "NDesumeur/neodex-plugin-decor-marais",
+  "version": "1.0.0",
+  "sha256": "5e909edf443fc433ed9c1e9eb36bf8fc1a448244eed7b704617cc7eb40f8fd06",
+  "approvedAt": "2026-11-22T19:05:25.770Z",
+  "neobase": ">=4.1.0",
+  "signature": "XKqyjxNVEV+cmUAECyvxRD8duoHNWgpNg9w9YSliJef82HnyTNytKHwOjQsihnFeiM46m81NOUV9H+cnAi+9CA=="
+}
